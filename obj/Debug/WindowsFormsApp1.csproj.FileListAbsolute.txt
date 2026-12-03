@@ -1,0 +1,215 @@
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Dashboard.resources
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.loginform.resources
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Billing.resources
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Appointments.resources
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\k.m\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.patients.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Billing.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.charts.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Dashboard.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Appointments.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.loginform.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.patients.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\k.m\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.Cryptography.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.TimeProvider.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Buffers.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Formats.Asn1.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Memory.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Json.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Channels.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.RateLimiting.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.Cryptography.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.TimeProvider.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Buffers.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Formats.Asn1.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Memory.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Json.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Channels.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.RateLimiting.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\cs\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\de\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\es\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\fr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\it\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ja\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ko\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pl\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pt-BR\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ru\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\tr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Billing.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.charts.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Dashboard.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Appointments.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.loginform.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.patients.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Rawan\Desktop\WindowsFormsApp1 (3)\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.Cryptography.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.TimeProvider.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Buffers.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Formats.Asn1.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Memory.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Json.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Channels.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.RateLimiting.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.Cryptography.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.TimeProvider.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Buffers.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Formats.Asn1.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Memory.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Text.Json.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Channels.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.RateLimiting.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\cs\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\de\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\es\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\fr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\it\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ja\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ko\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pl\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\pt-BR\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ru\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\tr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Billing.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.charts.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Dashboard.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Appointments.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.loginform.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.patients.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Rawan\Desktop\modern project code\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
